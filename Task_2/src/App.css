@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Hero image positioning */
+.hero-image-wrapper {
+  height: 650px;
+}
+
+/* Discount circle */
+.discount-circle {
+  width: 75px;
+  height: 75px;
+}
+
+/* Floating product cards */
+.floating-card {
+  min-width: 220px;
+  z-index: 3;
+}
+
+.card-one {
+  top: 30%;
+  left: -5%;
+}
+
+.card-two {
+  bottom: 10%;
+  right: -3%;
+}
+
+@media (max-width: 991px) {
+  .hero-image-wrapper {
+    height: 500px;
+  }
+
+  .card-one {
+    left: 0;
+  }
+
+  .card-two {
+    right: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-image-wrapper {
+    height: 400px;
+  }
+
+  .floating-card {
+    min-width: 165px;
+    padding: 8px !important;
+  }
+
+  .discount-circle {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+.header-search {
+  max-width: 420px;
+  height: 48px;
+  margin: auto;
+}
+
+.header-search .btn {
+  min-width: 65px;
+}
+
+.header-search input {
+  font-size: 14px;
+}
+
+.header-search .btn i {
+  font-size: 17px;
+}
